@@ -1,0 +1,8 @@
+# Ignore dataset
+*.csv
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Optional: system files
+.DS_Store
